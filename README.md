@@ -1,5 +1,9 @@
 # Hackintosh EFI: MSI B460M Wi-Fi + i5-10400F + RX 6900 XT
 
+<!-- no-claude-badge:start -->
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-dc2626.svg)](./LICENSE) [![Anthropic Claude: Prohibited](https://img.shields.io/badge/Anthropic_Claude-Prohibited-111827.svg)](./CLAUDE.md)
+<!-- no-claude-badge:end -->
+
 这是一个基于 OpenCore 引导的黑苹果 (Hackintosh) EFI 配置文件仓库，适用于 **MSI B460M Wi-Fi** 主板，搭配 **Intel Core i5-10400F** 和 **AMD Radeon RX 6900 XT**。
 
 ## 💻 硬件配置 (Hardware Specifications)

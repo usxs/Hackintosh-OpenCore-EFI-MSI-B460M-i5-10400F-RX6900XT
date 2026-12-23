@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "enabled": true,
+  "options": {
+    "mode": "strict"
+  },
+  "backup": {
+    "LICENSE": {
+      "existed": false,
+      "content": null
+    }
+  },
+  "updatedAt": "2026-12-23T07:58:25.768Z"
+}
